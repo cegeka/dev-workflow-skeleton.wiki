@@ -1,0 +1,1 @@
+![Component Diagram - Front-end](https://docs.google.com/drawings/d/1fAx5PUdRz1a4qvXbaJIQWW4F3CcJKJMJqq2YL_d3Jdw/pub?w=960&h=1387)
