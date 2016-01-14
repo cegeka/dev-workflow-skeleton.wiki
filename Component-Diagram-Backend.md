@@ -1,6 +1,6 @@
-![Component Diagram - Back-end](https://docs.google.com/drawings/d/1aGaHDK35N996XY17u1cmpa9aEIEaqLIqrW_a_0SiU-I/pub?w=960&amp;h=1387)
+![Component Diagram - Backend](https://docs.google.com/drawings/d/1aGaHDK35N996XY17u1cmpa9aEIEaqLIqrW_a_0SiU-I/pub?w=960&amp;h=1387)
 
-The back-end is built with [Spring Boot](http://projects.spring.io/spring-boot/) and has layered architecture. Each layer is responsible for a specific set of tasks as described in the next sections.
+The backend is built with [Spring Boot](http://projects.spring.io/spring-boot/) and has layered architecture. Each layer is responsible for a specific set of tasks as described in the next sections.
 
 ### Infrastructure
 The infrastructure layer is responsible for the integration with the database and for managing the application properties. This is configured in its Spring JavaConfig file `InfrastructureConfig`.
@@ -83,7 +83,7 @@ public class ServiceConfig {
 ```
 
 ### Rest
-The rest layer provides an API to the front-end to retrieve pets and set up dates. The REST resources are implemented using [Jersey](https://jersey.java.net/) which is loaded by the `spring-boot-starter-jersey` dependency. The `RestConfig` will register all Spring beans defined in the rest layer and will load the Jersey configuration.
+The rest layer provides an API to the frontend to retrieve pets and set up dates. The REST resources are implemented using [Jersey](https://jersey.java.net/) which is loaded by the `spring-boot-starter-jersey` dependency. The `RestConfig` will register all Spring beans defined in the rest layer and will load the Jersey configuration.
 
 ``` java
 /* RestConfig.java */

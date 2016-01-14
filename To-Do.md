@@ -5,10 +5,10 @@
     - [x] Diagram
     - [x] Explanation
 * [ ] Component Diagram
-    - [x] Back-end
+    - [x] Backend
         + [x] Diagram
         + [x] Explanation
-    - [ ] Front-end 
+    - [ ] Frontend 
         + [ ] Diagram
         + [ ] Explanation
             - Angular
@@ -17,8 +17,8 @@
             - Gulp
 * [ ] Docker
     * [ ] Database
-    * [ ] Back-end
-    * [ ] Front-end
+    * [ ] Backend
+    * [ ] Frontend
     * [ ] Networks
 * [ ] Maven + Gulp Build Locally
 * [ ] Jenkins Build
