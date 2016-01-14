@@ -15,10 +15,10 @@
             - Style Guide
             - ES2015
             - Gulp
-* [ ] Docker
-    * [ ] Database
-    * [ ] Backend
-    * [ ] Frontend
+* [x] Docker
+    * [x] Database
+    * [x] Backend
+    * [x] Frontend
     * [ ] Networks
 * [ ] Maven + Gulp Build Locally
 * [ ] Jenkins Build

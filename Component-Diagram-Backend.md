@@ -117,7 +117,7 @@ public class JerseyConfig extends ResourceConfig {
 }
 ```
 
-To make an executable jar providing the REST API defined in the rest layer it is necessary to load the [`spring-boot-maven-plugin`](https://docs.spring.io/spring-boot/docs/current/reference/html/build-tool-plugins-maven-plugin.html). This plugin will make a fat jar containing all the projects dependencies and will search for a `main` method in the project and configure it as `Main-Class` to start the jar. The `main` class for DWS will import all Spring JavaConfigs to bootstrap the Spring application context. Each layer is responsible for loading and scanning all things in its own layer. 
+To make an executable jar providing the REST API defined in the rest layer it is necessary to load the [`spring-boot-maven-plugin`](https://docs.spring.io/spring-boot/docs/current/reference/html/build-tool-plugins-maven-plugin.html). This plugin will make a fat jar containing all the projects dependencies and will search for a `main` method in the project and configure it as `Main-Class` to start the jar. The `main` class for DWS will import all Spring JavaConfigs to bootstrap the Spring application context. Each layer is responsible for loading and scanning all things in its own layer. Starting the jar will start an embedded tomcat which will listen on port 8080 for incoming requests.
 
 ``` java
 /* Application.java */
