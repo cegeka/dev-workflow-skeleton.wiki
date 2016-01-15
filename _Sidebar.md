@@ -8,5 +8,5 @@
     2. [Backend](https://github.com/cegeka/dev-workflow-skeleton/wiki/Docker-Backend)
     3. [Frontend](https://github.com/cegeka/dev-workflow-skeleton/wiki/Docker-Frontend)
     4. [Network](https://github.com/cegeka/dev-workflow-skeleton/wiki/Docker-Network)
-5. [Maven & Gulp](https://github.com/cegeka/dev-workflow-skeleton/wiki/Maven-&-Gulp)
+5. [Maven and Gulp](https://github.com/cegeka/dev-workflow-skeleton/wiki/Maven-and-Gulp)
 6. [To Do](https://github.com/cegeka/dev-workflow-skeleton/wiki/To-Do)
