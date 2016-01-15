@@ -91,7 +91,7 @@ RUN echo "deb http://packages.linuxmint.com debian import" \
 ENTRYPOINT ["Xvfb", ":1"]
 ```
 
-Instead of installing all tools required to build the project on the Jenkins machine a set of docker images is created which contain the tools necessary. So instead of installing Java and Maven on the Jenkins machine in the Dockerfile a `dws/mvn` image is created which is based on the official [Maven image](https://hub.docker.com/_/maven/). If a Maven task needs to be started on Jenkins a `dws/mvn` container is started in which the Jenkins workspace is mounted. Next the maven task is triggered in the container.
+[Instead of installing all tools](https://dzone.com/articles/orchestrating-workflows-with-jenkins-and-docker) required to build the project on the Jenkins machine a set of docker images is created which contain the tools necessary. So instead of installing Java and Maven on the Jenkins machine in the Dockerfile a `dws/mvn` image is created which is based on the official [Maven image](https://hub.docker.com/_/maven/). If a Maven task needs to be started on Jenkins a `dws/mvn` container is started in which the Jenkins workspace is mounted. Next the maven task is triggered in the container.
 
 ``` bash
 # Start Maven container
