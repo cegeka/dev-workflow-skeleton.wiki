@@ -1,1 +1,1 @@
-![Component Diagram - Frontend](https://docs.google.com/drawings/d/1fAx5PUdRz1a4qvXbaJIQWW4F3CcJKJMJqq2YL_d3Jdw/pub?w=960&h=1387)
+[![Component Diagram - Frontend](https://docs.google.com/drawings/d/1fAx5PUdRz1a4qvXbaJIQWW4F3CcJKJMJqq2YL_d3Jdw/pub?w=960&h=1387)](https://camo.githubusercontent.com/8947a9734311a47b65af2d2c8bcf35031a10d59e/68747470733a2f2f646f63732e676f6f676c652e636f6d2f64726177696e67732f642f3166417835505564527a31613471765862614a4951575734463343634a4b4a4d4a717132594c5f64334a64772f7075623f773d39363026683d31333837)

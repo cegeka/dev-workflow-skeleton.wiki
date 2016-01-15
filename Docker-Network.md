@@ -10,7 +10,7 @@ On user defined networks each container will have a mapping in its hosts file fo
 The default bridge network is kind of a special network. It is the only network that still supports container linking. But all the features of user defined networks are not applicable to the default bridge network.
 
 ### Example
-![Docker Bridge Network](https://docs.google.com/drawings/d/1LeBiKr7bSNCefLrKVpJFvSGDYNqeH3gmdRXBxgIJK00/pub?w=960&h=720)
+[![Docker Bridge Network](https://docs.google.com/drawings/d/1LeBiKr7bSNCefLrKVpJFvSGDYNqeH3gmdRXBxgIJK00/pub?w=960&h=720)](https://camo.githubusercontent.com/77cad91ff591c06260ca032167b77d55ed5192eb/68747470733a2f2f646f63732e676f6f676c652e636f6d2f64726177696e67732f642f314c6542694b723762534e4365664c724b56704a4676534744594e71654833676d645258427867494a4b30302f7075623f773d39363026683d373230)
 
 The network above can be created with the following [commands](https://docs.docker.com/engine/userguide/networking/work-with-networks/):
 ``` bash

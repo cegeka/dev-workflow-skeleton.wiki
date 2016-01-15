@@ -1,4 +1,4 @@
-![Component Diagram - Backend](https://docs.google.com/drawings/d/1aGaHDK35N996XY17u1cmpa9aEIEaqLIqrW_a_0SiU-I/pub?w=960&amp;h=1387)
+[![Component Diagram - Backend](https://docs.google.com/drawings/d/1aGaHDK35N996XY17u1cmpa9aEIEaqLIqrW_a_0SiU-I/pub?w=960&amp;h=1387)](https://camo.githubusercontent.com/5811b3d39d09fc7a4ccdd39ea25073027c7f89d3/68747470733a2f2f646f63732e676f6f676c652e636f6d2f64726177696e67732f642f3161476148444b33354e393936585931377531636d7061396145494561714c497172575f615f305369552d492f7075623f773d39363026616d703b683d31333837)
 
 The backend is built with [Spring Boot](http://projects.spring.io/spring-boot/) and has layered architecture. Each layer is responsible for a specific set of tasks as described in the next sections.
 
