@@ -5,7 +5,6 @@
         * Style Guide
         * ES2015
         * Gulp
-* [ ] Maven + Gulp Build Locally
 * [ ] Jenkins Build
     - [ ] Docker
     - [ ] Workflow
