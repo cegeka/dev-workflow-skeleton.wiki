@@ -110,3 +110,16 @@ def execMvn(mvnContainerName, task) {
         -Dmaven.test.failure.ignore=true ${task}"
 }
 ```
+
+Creating the build job is as easy as just creating a new workflow job in Jenkins and configuring the location of the Jenkinsfile on GitHub.
+
+``` bash
+# workflow job configuration
+Workflow 
+    - Definition: Workflow script from SCM
+        + SCM: Git
+            * URL: https://github.com/cegeka/dev-workflow-skeleton.git
+            * Credentials: none
+            * Branches to build: */master
+        + Script path: ops/jenkins/Jenkinsfile  
+```
